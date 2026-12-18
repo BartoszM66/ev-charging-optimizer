@@ -8,9 +8,9 @@ Aplikacja full-stack dla użytkownika samochodu elektrycznego umożliwiająca:
 ## Linki
 - **Repozytorium:** `https://github.com/BartoszM66/ev-charging-optimizer`
 - **Frontend (live):** `https://ev-charging-optimizer-delta.vercel.app`
-- **Backend API (live):** `https://ev-charging-optimizer-1a2h.onrender.com`
-- -Lista ładowarek: https://ev-charging-optimizer-1a2h.onrender.com/api/chargers
-- Miks energetyczny: https://ev-charging-optimizer-1a2h.onrender.com/api/energy-mix
+- **Backend API (live):** https://ev-charging-optimizer-1a2h.onrender.com
+  - Lista ładowarek: https://ev-charging-optimizer-1a2h.onrender.com/api/chargers
+  - Miks energetyczny: https://ev-charging-optimizer-1a2h.onrender.com/api/energy-mix
 
 > **Uwaga:** Backend działa na darmowym planie Render, który usypia serwis po okresie bezczynności. Pierwsze żądanie po przerwie może potrwać kilkadziesiąt sekund.
 
