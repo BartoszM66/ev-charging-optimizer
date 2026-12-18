@@ -5,6 +5,15 @@ Aplikacja full-stack dla użytkownika samochodu elektrycznego umożliwiająca:
 2. wyznaczenie najczystszego okna ładowania (1–6 pełnych godzin) w prognozie na dwa kolejne dni,
 3. rezerwację wybranej ładowarki, przegląd listy i kalendarza rezerwacji oraz ich anulowanie.
 
+## Linki
+- **Repozytorium:** `https://github.com/BartoszM66/ev-charging-optimizer`
+- **Frontend (live):** `https://ev-charging-optimizer-delta.vercel.app`
+- **Backend API (live):** `https://ev-charging-optimizer-1a2h.onrender.com`
+- -Lista ładowarek: https://ev-charging-optimizer-1a2h.onrender.com/api/chargers
+- Miks energetyczny: https://ev-charging-optimizer-1a2h.onrender.com/api/energy-mix
+
+> **Uwaga:** Backend działa na darmowym planie Render, który usypia serwis po okresie bezczynności. Pierwsze żądanie po przerwie może potrwać kilkadziesiąt sekund.
+
 ## Architektura i technologie
 Projekt jest zorganizowany jako monorepo z wyraźnie rozdzielonymi aplikacjami:
 
