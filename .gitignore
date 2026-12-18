@@ -1,0 +1,15 @@
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.local
+ev-backend/src/main/resources/application-local.yml
+
+# Build outputs
+ev-backend/target/
+ev-frontend/node_modules/
+ev-frontend/dist/
